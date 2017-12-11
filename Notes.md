@@ -1,5 +1,3 @@
-## Notes
-
 Notes, todos and random notes about the project
 
 #### @dovuro on `gamepad.supportsDiagonal`
