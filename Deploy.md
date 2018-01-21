@@ -3,7 +3,7 @@
 
 Clone the repo
 ```
-git clone https://github.com/dmg01/showcase
+git clone --recursive https://github.com/dmg01/showcase
 ```
 
 Edit the configuration
