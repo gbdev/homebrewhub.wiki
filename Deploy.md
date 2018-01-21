@@ -1,4 +1,3 @@
-### Backend
 **Requisites**: node, mongodb
 
 Clone the repo
@@ -53,7 +52,3 @@ npm start
 ```
 
 Your instance is live at `localhost:8080/`
-
-### Frontend
-
-`views` folder. Based on Bootstrap `v4.0.0-beta.2`.
