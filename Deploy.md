@@ -3,7 +3,7 @@
 
 Clone the repo
 ```
-git clone --recursive https://github.com/dmg01/showcase
+git clone --recursive https://github.com/dmg01/homebrewhub
 ```
 
 Edit the configuration
@@ -31,15 +31,24 @@ module.exports = {
 
 Start mongodb server
 ```
-cd showcase
-mkdir database
-mongod --dbpath=database --port 27018
+cd homebrewhub
+mkdir db
+mongod --dbpath=db --port 27018
 ```
 
 Node things
 ```
-cd showcase
+cd homebrewhub
 npm install
+```
+
+JSON database <--> Mongo Synchronization 
+```
+node sync.js
+```
+
+Start the app
+```
 npm start
 ```
 
