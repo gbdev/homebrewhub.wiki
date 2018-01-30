@@ -1,0 +1,1 @@
+The project is modular and splitted in 4 main parts. Read [here](home) to learn about what each part is and where/how its development occurs.
