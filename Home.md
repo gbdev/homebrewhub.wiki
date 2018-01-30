@@ -12,7 +12,7 @@ Welcome to the Homebrew Hub wiki. Here's how this project is implemented and how
   - [GameBoy Online](https://github.com/dmg01/GameBoy-Online): Vanilla JS
 
 - **Database**
-  - [dmg01/database](): Public exposed and community editable, including all assets, as JSON data
-  - Synced to the mongo database with [sync.js]()
+  - [dmg01/database](): Community editable as JSON data. Includes every asset.
+  - Periodically synced to the mongodb instance with [sync.js]()
 
-See [deploy]() to have a working instance of the entire stack locally
+See [deploy](Deploy) to have a working instance of the entire stack locally
