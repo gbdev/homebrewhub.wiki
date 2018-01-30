@@ -1,7 +1,7 @@
 Welcome to the Homebrew Hub wiki. Here's how this project is implemented and how you can start hacking and contribute.
 
 - **Frontend**
-  - Bootstrap 4 (jQuery for UI elements), Vanilla JS
+  - Bootstrap 4 (jQuery), Vanilla JS
   - EJS templating
   - [dmg01/homebrewhub](): `views/` folder
 
