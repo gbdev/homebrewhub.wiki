@@ -7,6 +7,7 @@ Welcome to the Homebrew Hub wiki. Here's how this project is implemented and how
 
 - **Backend**
   - NodeJS: Express, MongoDB, Mongoose, Passport
+  - [Comment API documentation](Comment-API)
 
 - **Game Boy Emulator**
   - [GameBoy Online](https://github.com/dmg01/GameBoy-Online): Vanilla JS
