@@ -34,6 +34,7 @@ cd homebrewhub
 mkdir db
 mongod --dbpath=db --port 27018
 ```
+> You can use the --smallfiles startup option when starting MongoDB to limit the size of the journal files to 128MB
 
 Node things
 ```
