@@ -14,6 +14,6 @@ Welcome to the Homebrew Hub wiki. Here's how this project is implemented and how
 
 - **Database**
   - [gbdev/database](): Community editable as JSON data. Includes every asset.
-  - Periodically synced to the mongodb instance with [sync.js]()
+  - Periodically synced to the mongodb instance with [sync.js]().
 
 See [deploy](Deploy) to have a working instance of the entire stack locally
