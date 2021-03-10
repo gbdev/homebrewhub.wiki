@@ -1,5 +1,16 @@
 **Requisites**: node, mongodb
 
+```
+apt install git curl gnupg2
+curl -fsSL https://deb.nodesource.com/setup_15.x | bash -
+apt-get install -y nodejs
+
+wget -qO - https://www.mongodb.org/static/pgp/server-4.4.asc | sudo apt-key add -
+echo "deb http://repo.mongodb.org/apt/debian buster/mongodb-org/4.4 main" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.4.list
+sudo apt-get install -y mongodb-org
+```
+
+
 Clone the repo
 ```
 git clone --recursive https://github.com/dmg01/homebrewhub
